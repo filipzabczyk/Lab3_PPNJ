@@ -21,7 +21,7 @@ namespace Lab3_PPNJ.Services
         {
             client = new HttpClient();
 
-            string apiKey = "180a611fdb887a05417f4f9db90b724e";
+            string apiKey = "TWÓJ_KLUCZ";
             string call = $"https://api.openweathermap.org/data/2.5/weather?q={city}&appid={apiKey}&units=metric&lang=pl";
 
             string response = await client.GetStringAsync(call);
